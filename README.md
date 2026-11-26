@@ -76,6 +76,11 @@ compromised too.
 publisher, or an ID one character off), extensions installed from a file, versions that
 have been pulled from the marketplaces, and published indicators of compromise.
 
+**Removed by Microsoft.** Extensions Microsoft pulled from the VS Marketplace for malware,
+impersonation, spam or an untrustworthy publisher. VS Code uninstalls these automatically;
+Cursor, Windsurf, VSCodium and other editors that use other marketplaces don't, so they can
+stay installed there for good. Removed for malware is high; the other reasons are medium.
+
 **Leftovers (`--hunt`).** Uninstalling a backdoored extension doesn't undo what it did.
 Hunt mode checks for known attacker SSH keys, recently changed `authorized_keys`,
 LaunchAgents pretending to be Apple, `@reboot` cron jobs and user services running hidden
@@ -138,8 +143,22 @@ Exit code is `1` when anything at or above `--fail-on` (default `high`) is found
 | EW017 | Installed manually from a `.vsix` |
 | EW018 | Installed or updated in the last week (context for other findings) |
 | EW020–EW027 | Hunt mode: attacker keys, known backdoor files, fake LaunchAgents, boot tasks, Startup scripts, live tunnels |
+| EW028 | Removed from the VS Marketplace by Microsoft (high for malware, medium otherwise) |
 
 Run `extwatch --list-rules` for the full descriptions.
+
+## Staying current
+
+Microsoft publishes every removal in
+[microsoft/vsmarketplace RemovedPackages.md](https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md),
+over 2,500 security removals so far. A [scheduled workflow](.github/workflows/update-data.yml)
+reads it **every day**, runs the tests, and commits `extwatch/data/removed.json` only when
+the list changed. It refuses to publish, and the run fails, if the list looks wrong: a row
+it can't read, too few entries, or more than 5% of entries gone at once. Run it yourself
+with `python tools/update_data.py --check`.
+
+The published indicators behind EW015 (file hashes, versions, attacker keys) are reviewed
+by hand, each with its source.
 
 ## How it was tested
 
@@ -155,7 +174,10 @@ Run `extwatch --list-rules` for the full descriptions.
 - **Marketplace comparison.** The VS Marketplace copy of the YAML extension 2.0.0 is
   byte-identical to its GitHub release, so an honest extension compares clean.
 - **SSH fingerprints** match `ssh-keygen` for Ed25519 and RSA keys.
-- 22 unit tests on Python 3.9, 3.11 and 3.13; CI also runs the action on the demo files.
+- **Removed extensions.** A clean extension carrying the ID of one Microsoft removed for
+  malware, installed in Cursor, is reported high; one removed for impersonation is medium;
+  an ordinary extension stays quiet.
+- 27 unit tests on Python 3.9, 3.11 and 3.13; CI also runs the action on the demo files.
 
 ```
 python -m unittest discover -s . -p "test_*.py" -v
@@ -170,11 +192,17 @@ python -m unittest discover -s . -p "test_*.py" -v
   and the comparison will match. Behaviour checks still apply in that case.
 - Hunt mode covers the common persistence spots, not every possible one. A clean result
   doesn't prove a machine is clean.
+- The removed list is as fresh as the last daily update. GitHub pauses scheduled workflows
+  in a repository with no activity for 60 days; re-enable it from the Actions tab if so.
 - extwatch reports; it never removes or changes anything.
 
 ## Related
 
 From the same team:
+[scriptwatch](https://github.com/viehgroup/scriptwatch) catches hacked website scripts,
+[nginxwatch](https://github.com/viehgroup/nginxwatch) checks whether nginx is exploitable,
+[ghostwatch](https://github.com/viehgroup/ghostwatch) finds hidden instructions for AI,
+[bumpwatch](https://github.com/viehgroup/bumpwatch) catches hijacked dependency updates,
 [slopwatch](https://github.com/viehgroup/slopwatch) blocks hallucinated and typosquatted
 packages, and [agentscan](https://github.com/viehgroup/agentscan) finds leaked keys and
 risky settings in AI agent configs.

@@ -6,3 +6,4 @@ dist/
 .venv/
 *.sarif
 *.vsix
+.data-changes.txt
