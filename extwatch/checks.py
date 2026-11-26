@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
 from .analyze import Hit, injected_prefix, near, scan_text
-from .data import known_bad, popular
+from .data import known_bad, popular, removed
 from .discover import Extension
 
 HIGH, MEDIUM, LOW = "high", "medium", "low"
@@ -45,7 +45,10 @@ RULES = {
     "EW025": ("Suspicious boot task", "A cron job or user service runs a hidden script or SSH tunnel at boot."),
     "EW026": ("Startup folder script", "A script runs at every Windows login."),
     "EW027": ("Active reverse SSH tunnel", "A running process is forwarding this machine's SSH port to a remote host."),
+    "EW028": ("Removed from the VS Marketplace", "Microsoft removed this extension from the VS Marketplace. VS Code "
+                                               "uninstalls these; Cursor, Windsurf and other editors don't."),
 }
+REMOVED_LIST = "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 
 CODE_FILES = (".js", ".cjs", ".mjs")
 MAX_SCAN = 30 * 1024 * 1024
@@ -205,6 +208,17 @@ def check_known_bad(ext: Extension, files: Dict[str, bytes]) -> List[Finding]:
     return out
 
 
+def check_removed(ext: Extension) -> List[Finding]:
+    entry = removed().get(ext.id)
+    if not entry:
+        return []
+    why = entry["reasons"]
+    sev = HIGH if any("malware" in r or "malicious" in r for r in why) else MEDIUM
+    return [Finding("EW028", sev, _target(ext), ext.location,
+                    f"Microsoft removed it from the VS Marketplace on {entry['date']} ({', '.join(why)})",
+                    f"Uninstall it. If it was removed for malware, run `extwatch --hunt` too. List: {REMOVED_LIST}")]
+
+
 def _edit1(a: str, b: str) -> bool:
     if a == b or abs(len(a) - len(b)) > 1:
         return False
@@ -275,6 +289,7 @@ def check_extension(ext: Extension, verdict=None, now: Optional[datetime] = None
     files = ext.read_files()
     findings: List[Finding] = []
     findings += check_known_bad(ext, files)
+    findings += check_removed(ext)
     findings += check_identity(ext)
     for rel, data in files.items():
         if rel.endswith(CODE_FILES) and len(data) <= MAX_SCAN and "/test/" not in f"/{rel}" and not rel.endswith(".map"):
@@ -285,7 +300,7 @@ def check_extension(ext: Extension, verdict=None, now: Optional[datetime] = None
     # hints into noise. High-severity behaviour still shows: a publisher's own
     # pipeline can be compromised too.
     if verdict is not None and verdict.matched and verdict.matched.verified_publisher:
-        findings = [x for x in findings if x.severity == HIGH or x.rule in ("EW015", "EW016")]
+        findings = [x for x in findings if x.severity == HIGH or x.rule in ("EW015", "EW016", "EW028")]
 
     if ext.source == "vsix" and not ext.is_vsix:
         findings.append(Finding("EW017", LOW, _target(ext), ext.location, "installed manually from a .vsix file",
