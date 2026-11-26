@@ -21,3 +21,16 @@ def popular() -> Dict[str, str]:
             ext_id, name = line.split("\t", 1)
             out[ext_id.strip().lower()] = name.strip()
     return out
+
+
+@lru_cache(maxsize=None)
+def removed() -> Dict[str, dict]:
+    """id -> {"date", "reasons"} for extensions Microsoft removed from the VS Marketplace.
+
+    Refreshed daily from Microsoft's list by tools/update_data.py; empty if not present.
+    """
+    try:
+        text = resources.files(__package__).joinpath("removed.json").read_text(encoding="utf-8")
+    except (FileNotFoundError, OSError):
+        return {}
+    return json.loads(text).get("extensions", {})
