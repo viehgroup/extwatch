@@ -564,6 +564,18 @@
 "impersonation"
 ]
 },
+"alex09x.mitts": {
+"date": "2026-11-25",
+"reasons": [
+"malware"
+]
+},
+"alex09x.rust-intelligence": {
+"date": "2026-11-25",
+"reasons": [
+"malware"
+]
+},
 "alexevanczuk.pks-vscode": {
 "date": "2025-12-09",
 "reasons": [
@@ -3216,14 +3228,62 @@
 "untrustworthy"
 ]
 },
+"devartsoftware.mcpserverforfirebird": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
+"devartsoftware.mcpserverforhubspot": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
 "devartsoftware.mcpserverformysql": {
 "date": "2026-11-24",
 "reasons": [
 "spam"
 ]
 },
+"devartsoftware.mcpserverfornetsuite": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
 "devartsoftware.mcpserverfororacle": {
 "date": "2026-11-24",
+"reasons": [
+"spam"
+]
+},
+"devartsoftware.mcpserverforsalesforce": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
+"devartsoftware.mcpserverforsalesforcemarketingcloud": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
+"devartsoftware.mcpserverforxbase": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
+"devartsoftware.mcpserverforzohocrm": {
+"date": "2026-11-25",
+"reasons": [
+"spam"
+]
+},
+"devartsoftware.mcpserveruniversal": {
+"date": "2026-11-25",
 "reasons": [
 "spam"
 ]
@@ -4732,6 +4792,12 @@
 "date": "2026-07-18",
 "reasons": [
 "impersonation"
+]
+},
+"forgegui.forgegui-studio": {
+"date": "2026-11-27",
+"reasons": [
+"untrustworthy"
 ]
 },
 "forms.gitlab-workflow-kontur": {
@@ -11309,6 +11375,12 @@
 "malware"
 ]
 },
+"roberto-menezes.git-dock": {
+"date": "2026-11-27",
+"reasons": [
+"untrustworthy"
+]
+},
 "robna.wordcount-selection": {
 "date": "2026-03-20",
 "reasons": [
@@ -15227,6 +15299,6 @@
 ]
 }
 },
-"retrieved": "2026-11-26",
+"retrieved": "2026-11-28",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
