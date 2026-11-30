@@ -342,6 +342,12 @@
 "malware"
 ]
 },
+"afiska.afiska-code": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
 "agendallc.zlux-board": {
 "date": "2026-09-06",
 "reasons": [
@@ -1092,6 +1098,30 @@
 "malware"
 ]
 },
+"arcthemes.atom-material-theme-extended": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
+"arcthemes.material-palenight-theme-extended": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
+"arcthemes.vscode-theme-darcula-pro-extended": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
+"arcthemes.vscode-theme-onedark-extended": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
 "ares-agent.ares-agent": {
 "date": "2026-07-04",
 "reasons": [
@@ -1378,6 +1408,12 @@
 "date": "2026-02-07",
 "reasons": [
 "impersonation"
+]
+},
+"ayushsshukla.lilim": {
+"date": "2026-11-30",
+"reasons": [
+"untrustworthy"
 ]
 },
 "azalea.editor-essentials-extensions": {
@@ -2110,6 +2146,12 @@
 "date": "2026-03-19",
 "reasons": [
 "malware"
+]
+},
+"centertest.centertest-live": {
+"date": "2026-11-30",
+"reasons": [
+"untrustworthy"
 ]
 },
 "ceo.sammarco": {
@@ -3088,6 +3130,18 @@
 "date": "2026-06-05",
 "reasons": [
 "impersonation"
+]
+},
+"datautility.data-utility-labs": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
+"datautility.datautility-labs": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
 ]
 },
 "datex2.vscode-gutter-preview-by-datex2l": {
@@ -5214,6 +5268,12 @@
 "impersonation"
 ]
 },
+"ginnis.gta-iv-theme-extended3": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
 "gisonyeung.pika-svelte-vscode": {
 "date": "2026-05-02",
 "reasons": [
@@ -5896,6 +5956,12 @@
 "date": "2026-08-07",
 "reasons": [
 "impersonation"
+]
+},
+"honeycut.gta-iv-theme": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
 ]
 },
 "honzapudil.vscode-theme-onedarker-custom": {
@@ -8501,6 +8567,12 @@
 "malware"
 ]
 },
+"mangothemes.gta-6-theme-extended": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
+]
+},
 "mantasmikai.vscode-theme-piuto": {
 "date": "2026-07-15",
 "reasons": [
@@ -9097,6 +9169,12 @@
 },
 "mttankkeo.vscode-flutter-widget-preview": {
 "date": "2026-08-18",
+"reasons": [
+"impersonation"
+]
+},
+"mtunique.vim-fcitx-remote": {
+"date": "2026-11-30",
 "reasons": [
 "impersonation"
 ]
@@ -14188,6 +14266,12 @@
 "malware"
 ]
 },
+"vscodevim-sneak-fork.vscodevim-sneak-fork": {
+"date": "2026-11-30",
+"reasons": [
+"impersonation"
+]
+},
 "vscplugindeveloperjay30.vscdeterminer": {
 "date": "2026-08-05",
 "reasons": [
@@ -14240,6 +14324,12 @@
 "date": "2026-08-03",
 "reasons": [
 "impersonation"
+]
+},
+"walke.gta-iv-theme-extended2": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
 ]
 },
 "walteh.embedded-languages-vscode": {
@@ -14408,6 +14498,12 @@
 "date": "2026-06-25",
 "reasons": [
 "impersonation"
+]
+},
+"windon.gta-iv-theme-extended": {
+"date": "2026-11-29",
+"reasons": [
+"malware"
 ]
 },
 "windy.windy-minecraft-debugger": {
@@ -15299,6 +15395,6 @@
 ]
 }
 },
-"retrieved": "2026-11-28",
+"retrieved": "2026-11-30",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
