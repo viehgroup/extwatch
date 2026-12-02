@@ -4181,6 +4181,12 @@
 "untrustworthy"
 ]
 },
+"employee-agents.employee-agents-ide": {
+"date": "2026-12-01",
+"reasons": [
+"malware"
+]
+},
 "eneve.genscript-eneve": {
 "date": "2026-02-25",
 "reasons": [
@@ -5946,6 +5952,12 @@
 "impersonation"
 ]
 },
+"hmcts.hmcts-builds": {
+"date": "2026-12-01",
+"reasons": [
+"impersonation"
+]
+},
 "holiday-themes.theme-coca-cola-christmas": {
 "date": "2026-10-01",
 "reasons": [
@@ -6328,6 +6340,12 @@
 "date": "2026-05-13",
 "reasons": [
 "untrustworthy"
+]
+},
+"irsooti.opencode-models": {
+"date": "2026-12-01",
+"reasons": [
+"impersonation"
 ]
 },
 "isagiyoichi.json-advanced-formatter-pro": {
@@ -7384,6 +7402,12 @@
 "date": "2026-05-30",
 "reasons": [
 "impersonation"
+]
+},
+"kjnjkn.gpt-code-antigravity": {
+"date": "2026-12-01",
+"reasons": [
+"malware"
 ]
 },
 "kliklamala.nimala-raku-lsp-client": {
@@ -9875,6 +9899,12 @@
 "malware"
 ]
 },
+"orangex4.hsnips": {
+"date": "2026-12-01",
+"reasons": [
+"impersonation"
+]
+},
 "orbitengineering.flowworks-app": {
 "date": "2026-11-03",
 "reasons": [
@@ -11007,6 +11037,12 @@
 "date": "2026-11-03",
 "reasons": [
 "malware"
+]
+},
+"quantumwizardz.threatlens-vscode": {
+"date": "2026-12-01",
+"reasons": [
+"untrustworthy"
 ]
 },
 "quartz.quartz-markdown-editor": {
@@ -15395,6 +15431,6 @@
 ]
 }
 },
-"retrieved": "2026-11-30",
+"retrieved": "2026-12-02",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
