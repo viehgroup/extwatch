@@ -1878,6 +1878,30 @@
 "impersonation"
 ]
 },
+"brokkeskold52.theme-cobalt12": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
+"brokkeskold52.theme-cobalt4": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
+"brokkeskold52.theme-cobalt5": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
+"brokkeskold52.theme-cobalt6": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
 "brunomueller.pixel-agents-cloud": {
 "date": "2026-09-29",
 "reasons": [
@@ -2674,6 +2698,12 @@
 "date": "2025-12-05",
 "reasons": [
 "impersonation"
+]
+},
+"confortoapo.min-theme2": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
 ]
 },
 "congyang.atom-one-dark-theme-intellij-idea": {
@@ -3959,6 +3989,12 @@
 "malware"
 ]
 },
+"ebas3craftsrl.unicredit-facepalm-prevention": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
 "ebdonato.donato-ariake-dark": {
 "date": "2026-07-15",
 "reasons": [
@@ -4073,6 +4109,12 @@
 "malware"
 ]
 },
+"elmorefugler77.gta-iv-theme-extended8": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
 "elodie.go-master": {
 "date": "2026-09-03",
 "reasons": [
@@ -4179,6 +4221,12 @@
 "date": "2026-11-12",
 "reasons": [
 "untrustworthy"
+]
+},
+"employee-agents-extension.employee-agents-extension": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
 ]
 },
 "employee-agents.employee-agents-ide": {
@@ -6126,6 +6174,12 @@
 "impersonation"
 ]
 },
+"i2288probe.i2288poc": {
+"date": "2026-12-03",
+"reasons": [
+"untrustworthy"
+]
+},
 "iabacus-publisher.iabacus-dev": {
 "date": "2026-03-19",
 "reasons": [
@@ -7404,6 +7458,12 @@
 "impersonation"
 ]
 },
+"kivirothemes.github-vscode-theme": {
+"date": "2026-12-03",
+"reasons": [
+"impersonation"
+]
+},
 "kjnjkn.gpt-code-antigravity": {
 "date": "2026-12-01",
 "reasons": [
@@ -7949,6 +8009,12 @@
 "impersonation"
 ]
 },
+"leartiste.focus-sounds-adhd": {
+"date": "2026-12-03",
+"reasons": [
+"untrustworthy"
+]
+},
 "legendaryredfox.run-kotlin-vscode": {
 "date": "2026-10-06",
 "reasons": [
@@ -8037,6 +8103,18 @@
 "date": "2026-09-04",
 "reasons": [
 "untrustworthy"
+]
+},
+"lightambriz.gta-iv-theme-extended-4": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
+"lightambriz.gta-iv-theme-extended-5": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
 ]
 },
 "lihengluo.proxy-bridge-extension-pack": {
@@ -9223,6 +9301,12 @@
 },
 "musiccreates.musicicgen": {
 "date": "2026-09-09",
+"reasons": [
+"malware"
+]
+},
+"mussellsielski.gta-iv-theme-extended7": {
+"date": "2026-12-03",
 "reasons": [
 "malware"
 ]
@@ -11129,6 +11213,12 @@
 "impersonation"
 ]
 },
+"r3basecraft.whoopsie": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
 "rabiloo.ethery": {
 "date": "2026-03-27",
 "reasons": [
@@ -11319,6 +11409,18 @@
 "date": "2026-04-30",
 "reasons": [
 "impersonation"
+]
+},
+"rebas3craftsrl.unicredit-facepalm-prevention": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
+"rebasecraft-srl.unicredit-oops-detector": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
 ]
 },
 "recolive.lldb-dap-android": {
@@ -12720,6 +12822,12 @@
 },
 "spinback.spinback": {
 "date": "2026-06-12",
+"reasons": [
+"malware"
+]
+},
+"sprintkeep.time-tracking-timesheets": {
+"date": "2026-12-03",
 "reasons": [
 "malware"
 ]
@@ -14362,6 +14470,12 @@
 "impersonation"
 ]
 },
+"wainiokaylor.min-theme3": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
 "walke.gta-iv-theme-extended2": {
 "date": "2026-11-29",
 "reasons": [
@@ -15112,6 +15226,12 @@
 "impersonation"
 ]
 },
+"zanellaivanoff.gta-iv-theme-extended6": {
+"date": "2026-12-03",
+"reasons": [
+"malware"
+]
+},
 "zaqueurodrigues.vscode-eclipse-keymap-complete": {
 "date": "2026-03-21",
 "reasons": [
@@ -15431,6 +15551,6 @@
 ]
 }
 },
-"retrieved": "2026-12-02",
+"retrieved": "2026-12-04",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
