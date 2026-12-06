@@ -4019,6 +4019,12 @@
 "impersonation"
 ]
 },
+"ebola-chan-bot.remotessh-server-installer": {
+"date": "2026-12-05",
+"reasons": [
+"malware"
+]
+},
 "echelonstudios.blockchain-language-support": {
 "date": "2025-09-03",
 "reasons": [
@@ -15551,6 +15557,6 @@
 ]
 }
 },
-"retrieved": "2026-12-04",
+"retrieved": "2026-12-06",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
