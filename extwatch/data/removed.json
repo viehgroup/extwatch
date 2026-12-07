@@ -2502,6 +2502,78 @@
 "malware"
 ]
 },
+"cobaltvsextensions.cobaltbuild": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltcsv": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltfocus": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltimage": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltlens": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltlocale": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltnotes": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltoutput": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltregex": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltsnap": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobaltthemes": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
+"cobaltvsextensions.cobalttidy": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
 "cobot100.cosave101": {
 "date": "2026-02-19",
 "reasons": [
@@ -2758,6 +2830,12 @@
 "date": "2026-05-26",
 "reasons": [
 "impersonation"
+]
+},
+"copilotstatistics.github-copilot-stats": {
+"date": "2026-12-07",
+"reasons": [
+"malware"
 ]
 },
 "corebyte.canvasstudiodev": {
@@ -4019,6 +4097,12 @@
 "impersonation"
 ]
 },
+"ebola-chan-bot.copilot-chat-injection": {
+"date": "2026-12-06",
+"reasons": [
+"malware"
+]
+},
 "ebola-chan-bot.remotessh-server-installer": {
 "date": "2026-12-05",
 "reasons": [
@@ -4626,6 +4710,12 @@
 "impersonation"
 ]
 },
+"filsingermarke.gta-6-theme-public": {
+"date": "2026-12-07",
+"reasons": [
+"malware"
+]
+},
 "fiyqkrc.opencode-vscode-client": {
 "date": "2026-07-06",
 "reasons": [
@@ -4912,6 +5002,12 @@
 "date": "2026-11-27",
 "reasons": [
 "untrustworthy"
+]
+},
+"formattter-publisher.formattter-addon": {
+"date": "2026-12-07",
+"reasons": [
+"malware"
 ]
 },
 "forms.gitlab-workflow-kontur": {
@@ -7396,6 +7492,12 @@
 "date": "2026-10-06",
 "reasons": [
 "impersonation"
+]
+},
+"kilmanheare.min-theme5": {
+"date": "2026-12-07",
+"reasons": [
+"malware"
 ]
 },
 "kindly-robotics.inferall-ai": {
@@ -15442,6 +15544,12 @@
 "impersonation"
 ]
 },
+"zpl.wmj-extension-pack": {
+"date": "2026-12-07",
+"reasons": [
+"spam"
+]
+},
 "zpy-ai.clinez": {
 "date": "2026-08-11",
 "reasons": [
@@ -15557,6 +15665,6 @@
 ]
 }
 },
-"retrieved": "2026-12-06",
+"retrieved": "2026-12-07",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
