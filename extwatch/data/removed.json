@@ -3390,6 +3390,12 @@
 "untrustworthy"
 ]
 },
+"derrowkoverman.feles-theme-2": {
+"date": "2026-12-09",
+"reasons": [
+"malware"
+]
+},
 "devartsoftware.mcpserverforfirebird": {
 "date": "2026-11-25",
 "reasons": [
@@ -10092,7 +10098,7 @@
 ]
 },
 "orangex4.hsnips": {
-"date": "2026-12-01",
+"date": "2026-12-09",
 "reasons": [
 "impersonation"
 ]
@@ -11159,6 +11165,12 @@
 "impersonation"
 ]
 },
+"qtax.file-worksets": {
+"date": "2026-12-09",
+"reasons": [
+"untrustworthy"
+]
+},
 "quant.quantam-m": {
 "date": "2026-06-14",
 "reasons": [
@@ -12166,6 +12178,12 @@
 "impersonation"
 ]
 },
+"sciolad.gta-6-theme-complete": {
+"date": "2026-12-08",
+"reasons": [
+"malware"
+]
+},
 "se-nora.noras-lsl-fp": {
 "date": "2026-10-30",
 "reasons": [
@@ -12174,6 +12192,12 @@
 },
 "seafteam.seaf": {
 "date": "2026-08-12",
+"reasons": [
+"impersonation"
+]
+},
+"sean0717.great-dark-icons": {
+"date": "2026-12-08",
 "reasons": [
 "impersonation"
 ]
@@ -14578,6 +14602,12 @@
 "impersonation"
 ]
 },
+"vysakhvs.antigravity-login": {
+"date": "2026-12-09",
+"reasons": [
+"impersonation"
+]
+},
 "wainiokaylor.min-theme3": {
 "date": "2026-12-03",
 "reasons": [
@@ -15665,6 +15695,6 @@
 ]
 }
 },
-"retrieved": "2026-12-07",
+"retrieved": "2026-12-09",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
