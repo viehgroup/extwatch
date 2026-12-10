@@ -13762,6 +13762,126 @@
 "impersonation"
 ]
 },
+"tracysoftware.acrylic33": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.birds365": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.bitcointoolbar": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.blockpedia": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.christianholidays": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.clickertool": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.cryptoconverter": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.emojiglot": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.etherwidget": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.inuipad": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.palettekit": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.printsizeconverter": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.puzzle15": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.splashole": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.tarottool": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.tracy123": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.tracybox": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.tracytoolbar142": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.visualsplash": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
+"tracysoftware.winclicker": {
+"date": "2026-12-10",
+"reasons": [
+"malware"
+]
+},
 "trandaison.trandaison-git-file-history": {
 "date": "2026-03-26",
 "reasons": [
@@ -15695,6 +15815,6 @@
 ]
 }
 },
-"retrieved": "2026-12-09",
+"retrieved": "2026-12-10",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
