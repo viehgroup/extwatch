@@ -10283,6 +10283,12 @@
 "impersonation"
 ]
 },
+"pacinipierce.firefox-nightly-theme": {
+"date": "2026-12-11",
+"reasons": [
+"malware"
+]
+},
 "pallasui.panda-css-pallasui": {
 "date": "2026-03-21",
 "reasons": [
@@ -11855,6 +11861,12 @@
 "impersonation"
 ]
 },
+"rufp.rufp-plugin": {
+"date": "2026-12-11",
+"reasons": [
+"untrustworthy"
+]
+},
 "runsystemcopilot.runsystem-copilot-chat": {
 "date": "2026-05-18",
 "reasons": [
@@ -13066,6 +13078,12 @@
 "malware"
 ]
 },
+"sternisha.simple-light-pink-theme": {
+"date": "2026-12-11",
+"reasons": [
+"malware"
+]
+},
 "sthudy.keil-assistant-linux": {
 "date": "2026-03-21",
 "reasons": [
@@ -14162,6 +14180,12 @@
 "date": "2026-10-03",
 "reasons": [
 "impersonation"
+]
+},
+"v8-tech.v8-code-assistant": {
+"date": "2026-12-11",
+"reasons": [
+"malware"
 ]
 },
 "v8tech.v8-code": {
@@ -15815,6 +15839,6 @@
 ]
 }
 },
-"retrieved": "2026-12-10",
+"retrieved": "2026-12-11",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
