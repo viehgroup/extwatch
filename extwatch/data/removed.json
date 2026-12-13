@@ -138,6 +138,12 @@
 "impersonation"
 ]
 },
+"6o8.explorer-sidekick": {
+"date": "2026-12-12",
+"reasons": [
+"impersonation"
+]
+},
 "71eb6d78-f65c-69f8-a0fd-58407e50bfc6.market": {
 "date": "2025-12-01",
 "reasons": [
@@ -9281,6 +9287,18 @@
 "untrustworthy"
 ]
 },
+"mohemedkhedr.cv-3d": {
+"date": "2026-12-12",
+"reasons": [
+"spam"
+]
+},
+"mohemedkhedr.mo": {
+"date": "2026-12-12",
+"reasons": [
+"spam"
+]
+},
 "moisessantoshernandez.go-live-pages": {
 "date": "2026-05-06",
 "reasons": [
@@ -15839,6 +15857,6 @@
 ]
 }
 },
-"retrieved": "2026-12-11",
+"retrieved": "2026-12-13",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
