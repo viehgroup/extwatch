@@ -4680,6 +4680,12 @@
 "untrustworthy"
 ]
 },
+"farinamfoghi.data-science-notebook-assist": {
+"date": "2026-12-14",
+"reasons": [
+"malware"
+]
+},
 "faxes.autominifyfiles": {
 "date": "2026-09-08",
 "reasons": [
@@ -10157,6 +10163,12 @@
 "impersonation"
 ]
 },
+"orgitpo.orange-gitpod-theme": {
+"date": "2026-12-13",
+"reasons": [
+"malware"
+]
+},
 "orivale.clineneo": {
 "date": "2026-05-19",
 "reasons": [
@@ -10575,6 +10587,12 @@
 "date": "2025-12-04",
 "reasons": [
 "malware"
+]
+},
+"pink-slime.pink-slime": {
+"date": "2026-12-14",
+"reasons": [
+"impersonation"
 ]
 },
 "pit00.brackets-scopes": {
@@ -13696,6 +13714,12 @@
 "spam"
 ]
 },
+"tokyo-night.nvtokyo": {
+"date": "2026-12-14",
+"reasons": [
+"impersonation"
+]
+},
 "toncorelabs.func-syntax-tool": {
 "date": "2026-05-21",
 "reasons": [
@@ -15857,6 +15881,6 @@
 ]
 }
 },
-"retrieved": "2026-12-13",
+"retrieved": "2026-12-14",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
