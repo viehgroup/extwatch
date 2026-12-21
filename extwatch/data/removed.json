@@ -1782,6 +1782,12 @@
 "untrustworthy"
 ]
 },
+"boboan.xterminal": {
+"date": "2026-12-18",
+"reasons": [
+"untrustworthy"
+]
+},
 "bobqianic.imperial-llm-dev": {
 "date": "2026-02-17",
 "reasons": [
@@ -4908,6 +4914,12 @@
 "impersonation"
 ]
 },
+"floookay.vscode-wpm-monitor": {
+"date": "2026-12-19",
+"reasons": [
+"impersonation"
+]
+},
 "floriani.mcp-hub": {
 "date": "2026-06-22",
 "reasons": [
@@ -7944,6 +7956,18 @@
 "malware"
 ]
 },
+"larry369.command-pocket": {
+"date": "2026-12-20",
+"reasons": [
+"untrustworthy"
+]
+},
+"larry369.skills-pocket": {
+"date": "2026-12-20",
+"reasons": [
+"untrustworthy"
+]
+},
 "lars-ve.cses-tracker": {
 "date": "2026-06-23",
 "reasons": [
@@ -9599,6 +9623,12 @@
 "malware"
 ]
 },
+"nestjs.observe": {
+"date": "2026-12-18",
+"reasons": [
+"impersonation"
+]
+},
 "neural-llm.power-claude": {
 "date": "2026-09-19",
 "reasons": [
@@ -9907,6 +9937,12 @@
 },
 "null-island.your-new-favorite-extension": {
 "date": "2026-02-19",
+"reasons": [
+"untrustworthy"
+]
+},
+"nullm0nk.xlsx-csv-viewer": {
+"date": "2026-12-17",
 "reasons": [
 "untrustworthy"
 ]
@@ -15352,6 +15388,12 @@
 "untrustworthy"
 ]
 },
+"yasstake.dot-git-explorer": {
+"date": "2026-12-20",
+"reasons": [
+"untrustworthy"
+]
+},
 "yeceen.ceenjs6": {
 "date": "2026-10-22",
 "reasons": [
@@ -15905,6 +15947,6 @@
 ]
 }
 },
-"retrieved": "2026-12-16",
+"retrieved": "2026-12-21",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
