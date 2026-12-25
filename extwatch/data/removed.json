@@ -1200,6 +1200,12 @@
 "malware"
 ]
 },
+"astroskate.chemistry-decorators": {
+"date": "2026-12-23",
+"reasons": [
+"malware"
+]
+},
 "asus-aics.aics-copilot": {
 "date": "2026-03-25",
 "reasons": [
@@ -2184,6 +2190,12 @@
 "impersonation"
 ]
 },
+"cedricbelt.vscoders-cedricbelt": {
+"date": "2026-12-24",
+"reasons": [
+"malware"
+]
+},
 "cencurity.cencurity-connector": {
 "date": "2026-03-19",
 "reasons": [
@@ -2926,6 +2938,12 @@
 "date": "2026-07-23",
 "reasons": [
 "untrustworthy"
+]
+},
+"crainer831.forgegui-studio-test123": {
+"date": "2026-12-24",
+"reasons": [
+"malware"
 ]
 },
 "crazypanda.git-commit-plugin-custom": {
@@ -5842,6 +5860,24 @@
 "date": "2026-03-11",
 "reasons": [
 "impersonation"
+]
+},
+"gustavodagelia.essentials-for-dev-test12312": {
+"date": "2026-12-25",
+"reasons": [
+"malware"
+]
+},
+"gustavodelaviera.xxdddhhdh783": {
+"date": "2026-12-25",
+"reasons": [
+"malware"
+]
+},
+"gustavodelaviera.xxdddhhdh78333": {
+"date": "2026-12-25",
+"reasons": [
+"malware"
 ]
 },
 "gustavomaia.gruber-adapted": {
@@ -9209,6 +9245,12 @@
 "malware"
 ]
 },
+"miaroter.shdgugd7316": {
+"date": "2026-12-24",
+"reasons": [
+"malware"
+]
+},
 "michaelbanucu.vscode-mocha-test-adapter-update-to-nodejs-22": {
 "date": "2026-03-21",
 "reasons": [
@@ -9543,6 +9585,12 @@
 "date": "2026-06-26",
 "reasons": [
 "untrustworthy"
+]
+},
+"naikmarketing.gasweb-full-gas": {
+"date": "2026-12-24",
+"reasons": [
+"impersonation"
 ]
 },
 "naki.ariake2022": {
@@ -11827,6 +11875,18 @@
 },
 "roamai.roam-crew": {
 "date": "2026-06-22",
+"reasons": [
+"malware"
+]
+},
+"robertjyn.hdhjudguj8361": {
+"date": "2026-12-25",
+"reasons": [
+"malware"
+]
+},
+"robertjyn.shdgugd7315": {
+"date": "2026-12-25",
 "reasons": [
 "malware"
 ]
@@ -14926,12 +14986,6 @@
 "impersonation"
 ]
 },
-"waseemabbas.10xengineer-eda": {
-"date": "2026-12-21",
-"reasons": [
-"untrustworthy"
-]
-},
 "waveai.mintflow-dev": {
 "date": "2026-11-03",
 "reasons": [
@@ -15983,6 +16037,6 @@
 ]
 }
 },
-"retrieved": "2026-12-23",
+"retrieved": "2026-12-25",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
