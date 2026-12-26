@@ -3396,6 +3396,12 @@
 "untrustworthy"
 ]
 },
+"deesyntax.syntax-buddy": {
+"date": "2026-12-25",
+"reasons": [
+"untrustworthy"
+]
+},
 "deltaai.novabase-prod": {
 "date": "2026-11-03",
 "reasons": [
@@ -16037,6 +16043,6 @@
 ]
 }
 },
-"retrieved": "2026-12-25",
+"retrieved": "2026-12-26",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
