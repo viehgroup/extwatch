@@ -6402,6 +6402,12 @@
 "impersonation"
 ]
 },
+"iammihirpanchal.contextscout": {
+"date": "2026-12-30",
+"reasons": [
+"untrustworthy"
+]
+},
 "iamthekaazz.valgrind-debug": {
 "date": "2026-05-07",
 "reasons": [
@@ -16145,6 +16151,6 @@
 ]
 }
 },
-"retrieved": "2026-12-30",
+"retrieved": "2026-12-31",
 "source": "https://github.com/microsoft/vsmarketplace/blob/main/RemovedPackages.md"
 }
